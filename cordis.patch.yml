@@ -1,0 +1,4 @@
+# Insert this local bundle into the profile composition.
+- insert:
+    - id: stat-show-float
+      name: 'dsh-stat-show-float'

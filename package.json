@@ -1,0 +1,67 @@
+{
+  "name": "dsh-stat-show-float",
+  "version": "0.1.0",
+  "description": "Draggable floating card with per-turn and whole-session token usage and CNY cost, replacing the built-in usage rows. | 可拖拽的用量与费用浮窗，替代本轮用量行与输入框统计。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib/",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "license": "MIT",
+  "author": "RaiuSuinTawo",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "usage",
+    "tokens",
+    "cost",
+    "floating-window",
+    "statistics",
+    "web-ui",
+    "ui"
+  ],
+  "homepage": "https://github.com/RaiuSuinTawo/dsh-stat-show-float#readme",
+  "bugs": {
+    "url": "https://github.com/RaiuSuinTawo/dsh-stat-show-float/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RaiuSuinTawo/dsh-stat-show-float.git"
+  },
+  "engines": {
+    "node": ">=22.15.0",
+    "dsh": "^0.2.2-rc.1"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

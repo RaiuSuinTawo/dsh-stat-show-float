@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Usage Float",
+    "description": "A draggable floating card with per-turn and whole-session token usage and CNY cost, replacing the built-in usage rows."
+  }
+}
